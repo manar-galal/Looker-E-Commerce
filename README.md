@@ -105,7 +105,19 @@ It highlights how Excel's analytical tools can be combined to transform raw e-co
 Data Analytics Portfolio Project
 
 Feedback and suggestions are always welcome!
+## Screenshots
 
+### Homepage
+![Homepage](images/HomePage.png)
+
+### Overview
+![Overview](images/Overview.png)
+
+### Events
+![Events](images/Events.png)
+
+### Inventory
+![Inventory](images/Inventory.png)
 
 
 
